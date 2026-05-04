@@ -1,0 +1,33 @@
+{
+  "name": "mega-digest",
+  "version": "1.0.0",
+  "description": "Telegram group digest: ingest, rank, multi-model summarization",
+  "main": "src/cli.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node src/cli.js run",
+    "run": "node src/cli.js run",
+    "dry-run": "node src/cli.js run --dry-run",
+    "since-2h": "node src/cli.js run --since-hours 2",
+    "since-2h-advance": "node src/cli.js run --since-hours 2 --advance-cursor",
+    "since-2h-dry": "node src/cli.js run --since-hours 2 --dry-run",
+    "since-4h": "node src/cli.js run --since-hours 4",
+    "since-4h-dry": "node src/cli.js run --since-hours 4 --dry-run",
+    "smoke-weights": "node scripts/smoke-user-weights.js",
+    "sync-admin-weights": "node src/cli.js sync-admin-weights",
+    "list-cursor-models": "node src/cli.js list-cursor-models"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.17.1",
+    "@cursor/sdk": "^1.0.12",
+    "better-sqlite3": "^11.6.0",
+    "dotenv": "^16.4.5",
+    "openai": "^5.3.0",
+    "telegram": "^2.22.2",
+    "yaml": "^2.7.0",
+    "zod": "^3.24.1"
+  },
+  "license": "MIT"
+}
